@@ -17,7 +17,7 @@ Find events and filter your search by location, date, and keywords.
   * fetch(https://app.ticketmaster.com/discovery/v2/events.json?keyword=golf&apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
   * fetch(https://app.ticketmaster.com/discovery/v2/events.json?city=Boston,+MA&apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
   * fetch(https://app.ticketmaster.com/discovery/v2/events.json?startDateTime=2020-08-01T14:00:00Z&apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
-## Get Specific Event
+## Get Details of a Specific Event
 Get details for a specific event using the unique identifier for the event. This includes the venue and location, the attraction(s), and the Ticketmaster Website URL for purchasing tickets for the event.
 * Endpoint: https://app.ticketmaster.com//discovery/v2/events/{id}
 * Search Criteria: event_id (required)
