@@ -1,4 +1,4 @@
-Deployed: `heroku link`
+Deployed: `https://eventbuddy-client-p3.herokuapp.com/`
 
 # Web API
 In order to implement all of the components of our proposed web application, we will need data from the following public API. 
