@@ -13,10 +13,10 @@ Find events and filter your search by location, date, and keywords.
 * Summary Results: Event name, event date, and venue location(s), event image
 * Details Results: Not Applicable
 * Sample Queries:
-  * fetch(https://app.ticketmaster.com/discovery/v2/events.json?apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
-  * fetch(https://app.ticketmaster.com/discovery/v2/events.json?keyword=golf&apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
-  * fetch(https://app.ticketmaster.com/discovery/v2/events.json?city=Boston,+MA&apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
-  * fetch(https://app.ticketmaster.com/discovery/v2/events.json?startDateTime=2020-08-01T14:00:00Z&apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
+  * Query all events: fetch(https://app.ticketmaster.com/discovery/v2/events.json?apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
+  * Query events that have the keyword 'golf': fetch(https://app.ticketmaster.com/discovery/v2/events.json?keyword=golf&apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
+  * Query events that are in Boston, MA: fetch(https://app.ticketmaster.com/discovery/v2/events.json?city=Boston,+MA&apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
+  * Query events that occur on at 2 PM on 08/01/2020: fetch(https://app.ticketmaster.com/discovery/v2/events.json?startDateTime=2020-08-01T14:00:00Z&apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V)
 ## Get Details of a Specific Event
 Get details for a specific event using the unique identifier for the event. This includes the venue and location, the attraction(s), and the Ticketmaster Website URL for purchasing tickets for the event.
 * Endpoint: https://app.ticketmaster.com//discovery/v2/events/{id}
@@ -24,7 +24,8 @@ Get details for a specific event using the unique identifier for the event. This
 * Summary Results: Not applicable
 * Details Results: Event name, event date, and venue location(s), event image(s), opening Time, link to buy tickets, description (optional), information (optional), accessibility (optional), ticket limit (optional), please note (optional)
 * Sample Query:
-  * https://app.ticketmaster.com/discovery/v2/events/G5vVZ4zQwhNp7.json?apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V
+  * Get details of the event New York Yankees v. Kansas City Royals: https://app.ticketmaster.com/discovery/v2/events/G5vVZ4zQwhNp7.json?apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V
+    * Results include information about the event such as start date and time, ticket sale start dates and price range, ticket sale status, venues, and more. 
 
 
 
