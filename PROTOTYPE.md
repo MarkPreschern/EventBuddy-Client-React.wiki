@@ -25,7 +25,5 @@ Get details for a specific event using the unique identifier for the event. This
 * Details Results: Event name, event date, and venue location(s), event image(s), opening Time, link to buy tickets, description (optional), information (optional), accessibility (optional), ticket limit (optional), please note (optional)
 * Sample Query:
   * Get details of the event New York Yankees v. Kansas City Royals: https://app.ticketmaster.com/discovery/v2/events/G5vVZ4zQwhNp7.json?apikey=JXfugI8vtmG4dlSSSa1CUyzGeMa91d9V
-    * Results include information about the event such as start date and time, ticket sale start dates and price range, ticket sale status, venues, and more. 
-
 
 
