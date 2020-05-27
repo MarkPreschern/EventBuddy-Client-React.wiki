@@ -1,1 +1,1 @@
-Welcome to the EventBuddy-Client-React wiki!
+Welcome to the EventBuddy app wiki!
